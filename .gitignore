@@ -1,0 +1,6 @@
+# Ignore the large dataset
+household_energy_weather.csv
+
+# Ignore Python cache
+__pycache__/
+*.pyc
